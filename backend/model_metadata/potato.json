@@ -1,0 +1,26 @@
+{
+  "crop": "potato",
+  "architecture": "EfficientNetV2B0",
+  "input_size": [
+    224,
+    224
+  ],
+  "classes": [
+    "Early Blight",
+    "Healthy",
+    "Late Blight"
+  ],
+  "class_to_idx": {
+    "Early Blight": 0,
+    "Healthy": 1,
+    "Late Blight": 2
+  },
+  "preprocessing": "keras.applications.efficientnet_v2.preprocess_input",
+  "normalization_note": "images resized to HxW, scaled to [0,255] float, then passed through the keras.applications preprocess_input for the architecture.",
+  "model_version": "1.0.0",
+  "trained_at": "2026-08-13T18:11:36.288651",
+  "train_samples": 1607,
+  "val_samples": 268,
+  "model_size_mb": 33.56,
+  "training_seed": 42
+}

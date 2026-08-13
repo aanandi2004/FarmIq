@@ -1,0 +1,41 @@
+{
+  "crop": "potato",
+  "architecture": "EfficientNetV2B0",
+  "model_path": "/Users/aanandiaarya/Documents/agriaid/farmiq/backend/saved_models/potato.keras",
+  "metadata_path": "/Users/aanandiaarya/Documents/agriaid/farmiq/backend/model_metadata/potato.json",
+  "run_dir": "/Users/aanandiaarya/Documents/agriaid/farmiq/ml/training/runs/potato_EfficientNetV2B0_20260813_180621",
+  "classes": [
+    "Early Blight",
+    "Healthy",
+    "Late Blight"
+  ],
+  "model_size_mb": 33.56,
+  "evaluation": {
+    "accuracy": 0.8029739776951673,
+    "macro_f1": 0.5558917002811392,
+    "weighted_f1": 0.7749419613584654,
+    "top2_accuracy": 0.9405204460966543,
+    "n_test": 269,
+    "per_class": {
+      "Early Blight": {
+        "precision": 0.702247191011236,
+        "recall": 1.0,
+        "f1": 0.8250825082508251,
+        "support": 125
+      },
+      "Healthy": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 19
+      },
+      "Late Blight": {
+        "precision": 1.0,
+        "recall": 0.728,
+        "f1": 0.8425925925925926,
+        "support": 125
+      }
+    },
+    "report_path": "/Users/aanandiaarya/Documents/agriaid/farmiq/ml/evaluation/reports/potato_report.json"
+  }
+}

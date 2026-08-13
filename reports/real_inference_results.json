@@ -1,0 +1,273 @@
+{
+  "generated_at_utc": "2026-08-13T16:42:06Z",
+  "description": "REAL FastAPI POST /predict with real test images and real .keras models. NO mocking.",
+  "environment": {
+    "sample_source": "row 0 of each crop's test.csv",
+    "mocked": false,
+    "monkeypatched": false,
+    "fastapi_test_client": true,
+    "real_keras_models": true,
+    "health_before_runs": {
+      "status": "ok",
+      "app_name": "FarmIQ API",
+      "version": "1.0.0",
+      "environment": "development",
+      "models_available": [
+        "potato",
+        "tomato",
+        "pepper",
+        "rice"
+      ],
+      "models_missing": [],
+      "weather_available": false
+    }
+  },
+  "per_crop": [
+    {
+      "crop": "potato",
+      "image_path": "ml/data/splits/potato/test/Early Blight/potato_Early_Blight_000006.jpg",
+      "ground_truth": "Early Blight",
+      "predicted_class": "Early Blight",
+      "confidence": 0.9996,
+      "confidence_level": "high",
+      "http_status": 200,
+      "response_json": {
+        "crop_type": "potato",
+        "predicted_class": "Early Blight",
+        "confidence": 0.9996,
+        "confidence_level": "high",
+        "all_probabilities": {
+          "Early Blight": 0.9996,
+          "Healthy": 0.0003,
+          "Late Blight": 0.0001
+        },
+        "treatment": {
+          "disease": "Early Blight",
+          "crop": "potato",
+          "organic_treatment": [
+            "Remove and destroy infected crop debris at season end to reduce overwintering inoculum.",
+            "Apply copper-based fungicides (Bordeaux mixture, fixed copper) on a protective schedule \u2014 follow local organic regulations and product labels.",
+            "Use Bacillus subtilis- or Bacillus amyloliquefaciens-based biocontrol products as a foliar spray early in disease development."
+          ],
+          "chemical_control": [
+            "Protectant fungicides such as chlorothalonil or mancozeb applied before infection are effective.",
+            "For curative control when symptoms appear, systemic products (e.g., those containing azoxystrobin, pyraclostrobin, or difenoconazole) may be used according to label \u2014 rotate mode-of-action groups to avoid fungicide resistance. ALWAYS consult a local certified agronomist and follow national registration and label requirements."
+          ],
+          "prevention": [
+            "Plant certified, disease-free seed potatoes \u2014 do not use saved seed from infected crops.",
+            "Choose resistant potato cultivars where available (e.g., varieties with known early-blight resistance).",
+            "Maintain adequate plant nutrition (especially potassium) to support foliage health."
+          ],
+          "environmental_management": [
+            "Practice 3\u20134 year crop rotation away from solanaceous crops (potato, tomato, pepper, eggplant).",
+            "Increase in-row and between-row spacing to improve air circulation and leaf drying.",
+            "Use drip or furrow irrigation; avoid overhead sprinkler irrigation that wets the canopy.",
+            "Hill potatoes properly to protect tubers from foliar-borne spore wash."
+          ],
+          "disclaimer": "This information is for general informational and educational purposes only and is NOT a substitute for professional advice from a qualified agronomist, crop-protection specialist, or local agricultural extension service. Always follow label instructions and local regulations before applying any product."
+        },
+        "weather": {
+          "available": false,
+          "location_query": null,
+          "temperature_c": null,
+          "humidity_percent": null,
+          "rainfall_mm_last3h": null,
+          "condition": null,
+          "wind_speed_ms": null,
+          "context_note": null,
+          "error": null
+        },
+        "model_used": "EfficientNetV2B0",
+        "inference_ms": 6803
+      },
+      "model_used": "EfficientNetV2B0",
+      "inference_ms": 6803,
+      "prediction_correct": true,
+      "walltime_ms": 6809,
+      "errors": []
+    },
+    {
+      "crop": "tomato",
+      "image_path": "ml/data/splits/tomato/test/Bacterial Spot/tomato_Bacterial_Spot_000001.jpg",
+      "ground_truth": "Bacterial Spot",
+      "predicted_class": "Bacterial Spot",
+      "confidence": 0.4085,
+      "confidence_level": "low",
+      "http_status": 200,
+      "response_json": {
+        "crop_type": "tomato",
+        "predicted_class": "Bacterial Spot",
+        "confidence": 0.4085,
+        "confidence_level": "low",
+        "all_probabilities": {
+          "Bacterial Spot": 0.4085,
+          "Early Blight": 0.0033,
+          "Healthy": 0.278,
+          "Late Blight": 0.007,
+          "Leaf Mold": 0.0888,
+          "Mosaic Virus": 0.0191,
+          "Septoria Leaf Spot": 0.0514,
+          "Target Spot": 0.0473,
+          "Two Spotted Spider Mite": 0.0549,
+          "Yellow Leaf Curl Virus": 0.0417
+        },
+        "treatment": {
+          "disease": "Bacterial Spot",
+          "crop": "tomato",
+          "organic_treatment": [
+            "Fixed copper products applied on a 7\u201310 day protective schedule, starting at transplant.",
+            "Biocontrol: Bacillus amyloliquefaciens / B. subtilis-based products; integrate with copper.",
+            "Remove and destroy severely infected transplants before field setting."
+          ],
+          "chemical_control": [
+            "Copper bactericides remain the standard protective material in conventional programs as well; some programs mix copper with mancozeb. Avoid mechanical cultivation when foliage is wet. Resistance to streptomycin is common \u2014 do not rely on it without a sensitivity test. Consult a local specialist for registered products in your jurisdiction."
+          ],
+          "prevention": [
+            "Use certified, pathogen-free seed and transplants. Hot-water seed treatment (50\u00b0C / 122\u00b0F for 25 min) can reduce seedborne inoculum if performed correctly.",
+            "Resistant cultivars are available for some Xanthomonas races \u2014 check for T2\u2013T5 resistance.",
+            "Disinfest tools, stakes, and equipment between fields; handle plants when dry."
+          ],
+          "environmental_management": [
+            "Practice 2\u20133 year crop rotation away from tomato/pepper and remove solanaceous weeds.",
+            "Avoid overhead irrigation; use drip. Improve plant spacing and pruning for air flow.",
+            "Work fields only when leaves are fully dry to prevent bacterial spread on hands/equipment."
+          ],
+          "disclaimer": "This information is for general informational and educational purposes only and is NOT a substitute for professional advice from a qualified agronomist, crop-protection specialist, or local agricultural extension service. Always follow label instructions and local regulations before applying any product."
+        },
+        "weather": {
+          "available": false,
+          "location_query": null,
+          "temperature_c": null,
+          "humidity_percent": null,
+          "rainfall_mm_last3h": null,
+          "condition": null,
+          "wind_speed_ms": null,
+          "context_note": null,
+          "error": null
+        },
+        "model_used": "EfficientNetV2B0",
+        "inference_ms": 1012
+      },
+      "model_used": "EfficientNetV2B0",
+      "inference_ms": 1012,
+      "prediction_correct": true,
+      "walltime_ms": 1017,
+      "errors": []
+    },
+    {
+      "crop": "pepper",
+      "image_path": "ml/data/splits/pepper/test/Bacterial Spot/pepper_Bacterial_Spot_000006.jpg",
+      "ground_truth": "Bacterial Spot",
+      "predicted_class": "Healthy",
+      "confidence": 0.8239,
+      "confidence_level": "high",
+      "http_status": 200,
+      "response_json": {
+        "crop_type": "pepper",
+        "predicted_class": "Healthy",
+        "confidence": 0.8239,
+        "confidence_level": "high",
+        "all_probabilities": {
+          "Bacterial Spot": 0.1761,
+          "Healthy": 0.8239
+        },
+        "treatment": {
+          "disease": "Healthy",
+          "crop": "pepper",
+          "organic_treatment": [
+            "No treatment needed \u2014 maintain preventive scouting."
+          ],
+          "chemical_control": [
+            "No disease-specific product needed."
+          ],
+          "prevention": [
+            "Certified seed, clean transplants, rotation, balanced nutrition."
+          ],
+          "environmental_management": [
+            "Avoid wetting foliage; maintain air flow."
+          ],
+          "disclaimer": "This information is for general informational and educational purposes only and is NOT a substitute for professional advice from a qualified agronomist, crop-protection specialist, or local agricultural extension service. Always follow label instructions and local regulations before applying any product."
+        },
+        "weather": {
+          "available": false,
+          "location_query": null,
+          "temperature_c": null,
+          "humidity_percent": null,
+          "rainfall_mm_last3h": null,
+          "condition": null,
+          "wind_speed_ms": null,
+          "context_note": null,
+          "error": null
+        },
+        "model_used": "EfficientNetV2B0",
+        "inference_ms": 968
+      },
+      "model_used": "EfficientNetV2B0",
+      "inference_ms": 968,
+      "prediction_correct": false,
+      "walltime_ms": 970,
+      "errors": []
+    },
+    {
+      "crop": "rice",
+      "image_path": "ml/data/splits/rice/test/Bacterial Blight/rice_Bacterial_Blight_000003.jpg",
+      "ground_truth": "Bacterial Blight",
+      "predicted_class": "Bacterial Blight",
+      "confidence": 0.6553,
+      "confidence_level": "moderate",
+      "http_status": 200,
+      "response_json": {
+        "crop_type": "rice",
+        "predicted_class": "Bacterial Blight",
+        "confidence": 0.6553,
+        "confidence_level": "moderate",
+        "all_probabilities": {
+          "Bacterial Blight": 0.6553,
+          "Blast": 0.0209,
+          "Brown Spot": 0.0058,
+          "Tungro": 0.318
+        },
+        "treatment": {
+          "disease": "Bacterial Blight",
+          "crop": "rice",
+          "organic_treatment": [
+            "Apply copper-based bactericides or botanical extracts (e.g., neem formulations) early in the season as part of an integrated program \u2014 efficacy against BB is moderate at best.",
+            "Remove and destroy infected stubble and straw after harvest to reduce primary inoculum."
+          ],
+          "chemical_control": [
+            "No highly effective curative bactericide exists; copper + antibiotics such as streptomycin (where legally registered) are used preventatively during booting. Relying on chemicals alone fails long-term due to resistance. Contact your national rice research program for guidelines."
+          ],
+          "prevention": [
+            "RESISTANT VARIETIES are the cornerstone (Xa genes, e.g., Xa21, Xa4, xa5, xa13 \u2014 choose varieties pyramided with multiple genes for durable resistance).",
+            "Use certified, disease-free seed; do not save seed from infected fields.",
+            "Balance N fertilization \u2014 excessive late nitrogen favors BB."
+          ],
+          "environmental_management": [
+            "Avoid very close planting; maintain recommended spacing for light and air penetration.",
+            "Drain fields periodically when feasible to reduce prolonged flooding at booting.",
+            "Control weeds (especially grasses and sedges) that are alternate hosts."
+          ],
+          "disclaimer": "This information is for general informational and educational purposes only and is NOT a substitute for professional advice from a qualified agronomist, crop-protection specialist, or local agricultural extension service. Always follow label instructions and local regulations before applying any product."
+        },
+        "weather": {
+          "available": false,
+          "location_query": null,
+          "temperature_c": null,
+          "humidity_percent": null,
+          "rainfall_mm_last3h": null,
+          "condition": null,
+          "wind_speed_ms": null,
+          "context_note": null,
+          "error": null
+        },
+        "model_used": "EfficientNetV2B0",
+        "inference_ms": 876
+      },
+      "model_used": "EfficientNetV2B0",
+      "inference_ms": 876,
+      "prediction_correct": true,
+      "walltime_ms": 878,
+      "errors": []
+    }
+  ]
+}

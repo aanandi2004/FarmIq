@@ -1,0 +1,52 @@
+# render.yaml — FarmIQ Render Blueprint (EXECUTABLE, not an example)
+#
+# Deploy: Render → Blueprints → New Blueprint Instance → select this repo
+# Service type: Python web service (FastAPI + TensorFlow-CPU + Uvicorn).
+#
+# Root directory: repo root. The Render build command installs from backend/requirements.txt.
+# Startup runs from the backend/ directory so `from app.main import app` resolves correctly.
+
+services:
+  - type: web
+    name: farmiq-api
+    runtime: python
+    region: oregon
+    plan: standard        # free/starter tier will likely OOM with 4x ~34MB keras models + TF
+    rootDir: .            # project repository root
+    buildCommand: pip install -r backend/requirements.txt
+    startCommand: cd backend && uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    autoDeploy: yes
+    pullRequestPreviewsEnabled: no
+
+    envVars:
+      # Render injects $PORT; we set it to a sensible default for preview/blueprints.
+      - key: PORT
+        value: "10000"
+
+      - key: ENVIRONMENT
+        value: production
+
+      - key: BACKEND_HOST
+        value: 0.0.0.0
+
+      # Comma-separated list of origins allowed to call the API.
+      # Override with your real Vercel/frontend domain in the Render Environment UI
+      # after first deploy. Example: https://farmiq.vercel.app
+      - key: BACKEND_CORS_ORIGINS
+        sync: false   # value filled in per environment via Render UI
+
+      # Optional OpenWeatherMap key. Weather context is disabled when empty.
+      - key: OPENWEATHER_API_KEY
+        sync: false
+
+      # Hugging Face Hub repo ID (format username/repo-name) holding:
+      #   potato.keras  tomato.keras  pepper.keras  rice.keras
+      #   potato.json   tomato.json   pepper.json   rice.json
+      # Set this via the Render UI after creating the HF repo.
+      - key: HUGGINGFACE_REPO_ID
+        sync: false
+
+      # Optional token for a PRIVATE Hugging Face model repo.
+      # Leave empty for a PUBLIC repo.
+      - key: HUGGINGFACE_TOKEN
+        sync: false

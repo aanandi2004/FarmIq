@@ -1,0 +1,40 @@
+{
+  "crop": "tomato",
+  "architecture": "EfficientNetV2B0",
+  "input_size": [
+    224,
+    224
+  ],
+  "classes": [
+    "Bacterial Spot",
+    "Early Blight",
+    "Healthy",
+    "Late Blight",
+    "Leaf Mold",
+    "Mosaic Virus",
+    "Septoria Leaf Spot",
+    "Target Spot",
+    "Two Spotted Spider Mite",
+    "Yellow Leaf Curl Virus"
+  ],
+  "class_to_idx": {
+    "Bacterial Spot": 0,
+    "Early Blight": 1,
+    "Healthy": 2,
+    "Late Blight": 3,
+    "Leaf Mold": 4,
+    "Mosaic Virus": 5,
+    "Septoria Leaf Spot": 6,
+    "Target Spot": 7,
+    "Two Spotted Spider Mite": 8,
+    "Yellow Leaf Curl Virus": 9
+  },
+  "preprocessing": "keras.applications.efficientnet_v2.preprocess_input",
+  "normalization_note": "images resized to HxW, scaled to [0,255] float, then passed through the keras.applications preprocess_input for the architecture.",
+  "model_version": "1.0.0",
+  "trained_at": "2026-08-13T20:35:20.142808",
+  "train_samples": 12886,
+  "val_samples": 2147,
+  "model_size_mb": 33.58,
+  "training_seed": 42
+}

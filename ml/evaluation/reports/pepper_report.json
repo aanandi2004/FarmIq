@@ -1,0 +1,43 @@
+{
+  "crop": "pepper",
+  "architecture": "EfficientNetV2B0",
+  "input_size": [
+    224,
+    224
+  ],
+  "n_test_samples": 303,
+  "metrics": {
+    "accuracy": 0.9438943894389439,
+    "macro_f1": 0.9405367965367966,
+    "weighted_f1": 0.943101624448159,
+    "top2_accuracy": 1.0
+  },
+  "per_class": {
+    "Bacterial Spot": {
+      "precision": 1.0,
+      "recall": 0.8629032258064516,
+      "f1": 0.9264069264069265,
+      "support": 124
+    },
+    "Healthy": {
+      "precision": 0.9132653061224489,
+      "recall": 1.0,
+      "f1": 0.9546666666666667,
+      "support": 179
+    }
+  },
+  "confusion_matrix": [
+    [
+      107,
+      17
+    ],
+    [
+      0,
+      179
+    ]
+  ],
+  "classification_report_text": "                precision    recall  f1-score   support\n\nBacterial Spot     1.0000    0.8629    0.9264       124\n       Healthy     0.9133    1.0000    0.9547       179\n\n      accuracy                         0.9439       303\n     macro avg     0.9566    0.9315    0.9405       303\n  weighted avg     0.9488    0.9439    0.9431       303\n",
+  "plot_paths": {
+    "confusion_matrix": "/Users/aanandiaarya/Documents/agriaid/farmiq/ml/evaluation/figures/pepper_confusion_matrix.png"
+  }
+}

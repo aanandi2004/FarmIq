@@ -1,0 +1,24 @@
+{
+  "crop": "pepper",
+  "architecture": "EfficientNetV2B0",
+  "input_size": [
+    224,
+    224
+  ],
+  "classes": [
+    "Bacterial Spot",
+    "Healthy"
+  ],
+  "class_to_idx": {
+    "Bacterial Spot": 0,
+    "Healthy": 1
+  },
+  "preprocessing": "keras.applications.efficientnet_v2.preprocess_input",
+  "normalization_note": "images resized to HxW, scaled to [0,255] float, then passed through the keras.applications preprocess_input for the architecture.",
+  "model_version": "1.0.0",
+  "trained_at": "2026-08-13T18:39:29.814952",
+  "train_samples": 1824,
+  "val_samples": 304,
+  "model_size_mb": 33.56,
+  "training_seed": 42
+}

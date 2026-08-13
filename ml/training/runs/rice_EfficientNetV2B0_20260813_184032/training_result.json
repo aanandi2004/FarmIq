@@ -1,0 +1,48 @@
+{
+  "crop": "rice",
+  "architecture": "EfficientNetV2B0",
+  "model_path": "/Users/aanandiaarya/Documents/agriaid/farmiq/backend/saved_models/rice.keras",
+  "metadata_path": "/Users/aanandiaarya/Documents/agriaid/farmiq/backend/model_metadata/rice.json",
+  "run_dir": "/Users/aanandiaarya/Documents/agriaid/farmiq/ml/training/runs/rice_EfficientNetV2B0_20260813_184032",
+  "classes": [
+    "Bacterial Blight",
+    "Blast",
+    "Brown Spot",
+    "Tungro"
+  ],
+  "model_size_mb": 33.56,
+  "evaluation": {
+    "accuracy": 0.9515669515669516,
+    "macro_f1": 0.9523206257007749,
+    "weighted_f1": 0.9516945001720076,
+    "top2_accuracy": 0.9971509971509972,
+    "n_test": 351,
+    "per_class": {
+      "Bacterial Blight": {
+        "precision": 1.0,
+        "recall": 0.9016393442622951,
+        "f1": 0.9482758620689655,
+        "support": 61
+      },
+      "Blast": {
+        "precision": 1.0,
+        "recall": 0.9076923076923077,
+        "f1": 0.9516129032258065,
+        "support": 65
+      },
+      "Brown Spot": {
+        "precision": 0.987012987012987,
+        "recall": 0.9382716049382716,
+        "f1": 0.9620253164556962,
+        "support": 81
+      },
+      "Tungro": {
+        "precision": 0.9,
+        "recall": 1.0,
+        "f1": 0.9473684210526315,
+        "support": 144
+      }
+    },
+    "report_path": "/Users/aanandiaarya/Documents/agriaid/farmiq/ml/evaluation/reports/rice_report.json"
+  }
+}

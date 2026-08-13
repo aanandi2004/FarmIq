@@ -1,0 +1,90 @@
+{
+  "crop": "tomato",
+  "architecture": "EfficientNetV2B0",
+  "model_path": "/Users/aanandiaarya/Documents/agriaid/farmiq/backend/saved_models/tomato.keras",
+  "metadata_path": "/Users/aanandiaarya/Documents/agriaid/farmiq/backend/model_metadata/tomato.json",
+  "run_dir": "/Users/aanandiaarya/Documents/agriaid/farmiq/ml/training/runs/tomato_EfficientNetV2B0_20260813_190849",
+  "classes": [
+    "Bacterial Spot",
+    "Early Blight",
+    "Healthy",
+    "Late Blight",
+    "Leaf Mold",
+    "Mosaic Virus",
+    "Septoria Leaf Spot",
+    "Target Spot",
+    "Two Spotted Spider Mite",
+    "Yellow Leaf Curl Virus"
+  ],
+  "model_size_mb": 33.58,
+  "evaluation": {
+    "accuracy": 0.8756983240223464,
+    "macro_f1": 0.8493192913847707,
+    "weighted_f1": 0.8742159925579408,
+    "top2_accuracy": 0.9688081936685289,
+    "n_test": 2148,
+    "per_class": {
+      "Bacterial Spot": {
+        "precision": 0.8844621513944223,
+        "recall": 0.9288702928870293,
+        "f1": 0.9061224489795918,
+        "support": 239
+      },
+      "Early Blight": {
+        "precision": 0.8314606741573034,
+        "recall": 0.592,
+        "f1": 0.6915887850467289,
+        "support": 125
+      },
+      "Healthy": {
+        "precision": 0.6655290102389079,
+        "recall": 0.9948979591836735,
+        "f1": 0.7975460122699386,
+        "support": 196
+      },
+      "Late Blight": {
+        "precision": 0.8530612244897959,
+        "recall": 0.920704845814978,
+        "f1": 0.885593220338983,
+        "support": 227
+      },
+      "Leaf Mold": {
+        "precision": 0.7706422018348624,
+        "recall": 0.8936170212765957,
+        "f1": 0.8275862068965517,
+        "support": 94
+      },
+      "Mosaic Virus": {
+        "precision": 0.9361702127659575,
+        "recall": 0.9777777777777777,
+        "f1": 0.9565217391304348,
+        "support": 45
+      },
+      "Septoria Leaf Spot": {
+        "precision": 0.9879518072289156,
+        "recall": 0.7420814479638009,
+        "f1": 0.8475452196382429,
+        "support": 221
+      },
+      "Target Spot": {
+        "precision": 0.9008264462809917,
+        "recall": 0.630057803468208,
+        "f1": 0.7414965986394558,
+        "support": 173
+      },
+      "Two Spotted Spider Mite": {
+        "precision": 0.8490566037735849,
+        "recall": 0.9,
+        "f1": 0.8737864077669902,
+        "support": 200
+      },
+      "Yellow Leaf Curl Virus": {
+        "precision": 0.975609756097561,
+        "recall": 0.9554140127388535,
+        "f1": 0.9654062751407884,
+        "support": 628
+      }
+    },
+    "report_path": "/Users/aanandiaarya/Documents/agriaid/farmiq/ml/evaluation/reports/tomato_report.json"
+  }
+}

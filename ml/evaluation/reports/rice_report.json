@@ -1,0 +1,71 @@
+{
+  "crop": "rice",
+  "architecture": "EfficientNetV2B0",
+  "input_size": [
+    224,
+    224
+  ],
+  "n_test_samples": 351,
+  "metrics": {
+    "accuracy": 0.9515669515669516,
+    "macro_f1": 0.9523206257007749,
+    "weighted_f1": 0.9516945001720076,
+    "top2_accuracy": 0.9971509971509972
+  },
+  "per_class": {
+    "Bacterial Blight": {
+      "precision": 1.0,
+      "recall": 0.9016393442622951,
+      "f1": 0.9482758620689655,
+      "support": 61
+    },
+    "Blast": {
+      "precision": 1.0,
+      "recall": 0.9076923076923077,
+      "f1": 0.9516129032258065,
+      "support": 65
+    },
+    "Brown Spot": {
+      "precision": 0.987012987012987,
+      "recall": 0.9382716049382716,
+      "f1": 0.9620253164556962,
+      "support": 81
+    },
+    "Tungro": {
+      "precision": 0.9,
+      "recall": 1.0,
+      "f1": 0.9473684210526315,
+      "support": 144
+    }
+  },
+  "confusion_matrix": [
+    [
+      55,
+      0,
+      0,
+      6
+    ],
+    [
+      0,
+      59,
+      1,
+      5
+    ],
+    [
+      0,
+      0,
+      76,
+      5
+    ],
+    [
+      0,
+      0,
+      0,
+      144
+    ]
+  ],
+  "classification_report_text": "                  precision    recall  f1-score   support\n\nBacterial Blight     1.0000    0.9016    0.9483        61\n           Blast     1.0000    0.9077    0.9516        65\n      Brown Spot     0.9870    0.9383    0.9620        81\n          Tungro     0.9000    1.0000    0.9474       144\n\n        accuracy                         0.9516       351\n       macro avg     0.9718    0.9369    0.9523       351\n    weighted avg     0.9560    0.9516    0.9517       351\n",
+  "plot_paths": {
+    "confusion_matrix": "/Users/aanandiaarya/Documents/agriaid/farmiq/ml/evaluation/figures/rice_confusion_matrix.png"
+  }
+}

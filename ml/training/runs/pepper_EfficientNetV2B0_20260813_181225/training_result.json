@@ -1,0 +1,34 @@
+{
+  "crop": "pepper",
+  "architecture": "EfficientNetV2B0",
+  "model_path": "/Users/aanandiaarya/Documents/agriaid/farmiq/backend/saved_models/pepper.keras",
+  "metadata_path": "/Users/aanandiaarya/Documents/agriaid/farmiq/backend/model_metadata/pepper.json",
+  "run_dir": "/Users/aanandiaarya/Documents/agriaid/farmiq/ml/training/runs/pepper_EfficientNetV2B0_20260813_181225",
+  "classes": [
+    "Bacterial Spot",
+    "Healthy"
+  ],
+  "model_size_mb": 33.56,
+  "evaluation": {
+    "accuracy": 0.9438943894389439,
+    "macro_f1": 0.9405367965367966,
+    "weighted_f1": 0.943101624448159,
+    "top2_accuracy": 1.0,
+    "n_test": 303,
+    "per_class": {
+      "Bacterial Spot": {
+        "precision": 1.0,
+        "recall": 0.8629032258064516,
+        "f1": 0.9264069264069265,
+        "support": 124
+      },
+      "Healthy": {
+        "precision": 0.9132653061224489,
+        "recall": 1.0,
+        "f1": 0.9546666666666667,
+        "support": 179
+      }
+    },
+    "report_path": "/Users/aanandiaarya/Documents/agriaid/farmiq/ml/evaluation/reports/pepper_report.json"
+  }
+}

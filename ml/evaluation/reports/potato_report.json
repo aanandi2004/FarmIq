@@ -1,0 +1,56 @@
+{
+  "crop": "potato",
+  "architecture": "EfficientNetV2B0",
+  "input_size": [
+    224,
+    224
+  ],
+  "n_test_samples": 269,
+  "metrics": {
+    "accuracy": 0.8029739776951673,
+    "macro_f1": 0.5558917002811392,
+    "weighted_f1": 0.7749419613584654,
+    "top2_accuracy": 0.9405204460966543
+  },
+  "per_class": {
+    "Early Blight": {
+      "precision": 0.702247191011236,
+      "recall": 1.0,
+      "f1": 0.8250825082508251,
+      "support": 125
+    },
+    "Healthy": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 19
+    },
+    "Late Blight": {
+      "precision": 1.0,
+      "recall": 0.728,
+      "f1": 0.8425925925925926,
+      "support": 125
+    }
+  },
+  "confusion_matrix": [
+    [
+      125,
+      0,
+      0
+    ],
+    [
+      19,
+      0,
+      0
+    ],
+    [
+      34,
+      0,
+      91
+    ]
+  ],
+  "classification_report_text": "              precision    recall  f1-score   support\n\nEarly Blight     0.7022    1.0000    0.8251       125\n     Healthy     0.0000    0.0000    0.0000        19\n Late Blight     1.0000    0.7280    0.8426       125\n\n    accuracy                         0.8030       269\n   macro avg     0.5674    0.5760    0.5559       269\nweighted avg     0.7910    0.8030    0.7749       269\n",
+  "plot_paths": {
+    "confusion_matrix": "/Users/aanandiaarya/Documents/agriaid/farmiq/ml/evaluation/figures/potato_confusion_matrix.png"
+  }
+}
