@@ -11,7 +11,7 @@ services:
     name: farmiq-api
     runtime: python
     region: oregon
-    plan: standard        # free/starter tier will likely OOM with 4x ~34MB keras models + TF
+    plan: free        # free/starter tier will likely OOM with 4x ~34MB keras models + TF
     rootDir: .            # project repository root
     buildCommand: pip install -r backend/requirements.txt
     startCommand: cd backend && uvicorn app.main:app --host 0.0.0.0 --port $PORT
